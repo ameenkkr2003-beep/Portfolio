@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ameen Ali K — Portfolio</title>
+<meta name="description" content="Portfolio of Ameen Ali K, Mechanical Engineering student at Toc H Institute of Science and Technology: five projects with annotated screenshots.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236b4226'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23f5ece0' font-family='Georgia' font-weight='700'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=12">
+</head>
+<body data-view="home">
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="wipe" aria-hidden="true"></div>
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a class="brand" href="#top">Ameen Ali K</a>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero v-home">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+     <h1>Ameen Ali K</h1>
+      <p class="role">Mechanical Engineering student</p>
+      <p class="lead">I build working apps, sites and games. Open the Projects page to see five of my builds, each with its features shown on real screenshots.</p>
+      <div class="cta"><a class="btn" href="#projects">See my projects</a><a class="btn ghost" href="#contact">Contact</a></div>
+    </div>
+    <!-- PHOTO: save your photo as portfolio/assets/photo.jpg and it appears here automatically. -->
+    <figure class="portrait">
+      <div class="portrait-frame">
+        <img id="photo" src="assets/photo.jpg" alt="Portrait of Ameen Ali K" onerror="this.remove()">
+        <div class="portrait-gap"><span>Photo</span><small>add assets/photo.jpg</small></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="about-sec v-home" id="about">
+  <div class="wrap narrow reveal">
+    <h2 class="sec-title">About</h2>
+    <p class="big">I am studying Mechanical Engineering at <strong>Toc H Institute of Science and Technology</strong>.</p>
+    <p>I like building things I can use: a job-search helper, a money tracker, a clothing store site, a 3D game and a study app. This page shows each one with a description and every feature on a screenshot.</p>
+  </div>
+</section>
+
+<section class="projects-sec v-projects" id="projects">
+  <div class="wrap">
+    <h2 class="sec-title reveal">Projects</h2>
+    <div class="cards">
+      <a class="card reveal" href="#job-hunter"><div class="card-img"><img src="assets/shots/jh-05-jobs-top-stats-filters.jpg" alt="Job Hunter with CV Builder screenshot" loading="lazy"></div><div class="card-body"><span class="num">01</span><h3>Job Hunter with CV Builder</h3><p>Finds fresher jobs, scores each one out of 10, flags fake ones and writes a CV for the job you pick.</p><ul class="tags"><li>Python</li><li>Flask</li><li>Runs on my laptop</li></ul><span class="more">View project <i aria-hidden="true">→</i></span></div></a>
+      <a class="card reveal" href="#expense-tracker"><div class="card-img"><img src="assets/shots/et-07-dashboard-with-data.jpg" alt="Expense Tracker screenshot" loading="lazy"></div><div class="card-body"><span class="num">02</span><h3>Expense Tracker</h3><p>A phone-style money tracker with a calculator, charts, bill splitting and savings targets.</p><ul class="tags"><li>Single HTML file</li><li>Data stays in the browser</li></ul><span class="more">View project <i aria-hidden="true">→</i></span></div></a>
+      <a class="card reveal" href="#kkr-clothing"><div class="card-img"><img src="assets/shots/kkr-00d-hero-hanger-final.jpg" alt="KKR Clothing: Custom-Made Dresses screenshot" loading="lazy"></div><div class="card-body"><span class="num">03</span><h3>KKR Clothing: Custom-Made Dresses</h3><p>A luxury-styled storefront for made-to-measure clothing, from landing hero to bag.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Static website</li></ul><span class="more">View project <i aria-hidden="true">→</i></span></div></a>
+      <a class="card reveal" href="#tdm-fight"><div class="card-img"><img src="assets/shots/game-02-match-start.jpg" alt="TDM Fight: 3D Browser Game screenshot" loading="lazy"></div><div class="card-body"><span class="num">04</span><h3>TDM Fight: 3D Browser Game</h3><p>A first-person warehouse shooter, one player against four computer-controlled enemies.</p><ul class="tags"><li>three.js</li><li>JavaScript</li><li>Single HTML file</li></ul><span class="more">View project <i aria-hidden="true">→</i></span></div></a>
+      <a class="card reveal" href="#exam-prep"><div class="card-img"><img src="assets/shots/ep-01-home-all-files.jpg" alt="Ameen's Exam Prep screenshot" loading="lazy"></div><div class="card-body"><span class="num">05</span><h3>Ameen's Exam Prep</h3><p>Turns my notes, question papers and slides into a study pack with summary, flashcards, quiz and likely questions.</p><ul class="tags"><li>Node.js</li><li>Local web app</li></ul><span class="more">View project <i aria-hidden="true">→</i></span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="project" id="job-hunter">
+  <div class="wrap">
+    <header class="reveal"><span class="num">01</span><h2>Job Hunter with CV Builder</h2><p class="tagline">Finds fresher jobs, scores each one out of 10, flags fake ones and writes a CV for the job you pick.</p><ul class="tags"><li>Python</li><li>Flask</li><li>Runs on my laptop</li></ul></header>
+    <div class="about reveal"><div class="about-text"><h3>About this project</h3><p>A job-search helper for freshers. I upload my CV (or have Claude write one by asking me questions), choose the roles, country, level and places I want, and it searches LinkedIn, Indeed, Naukri and Glassdoor. Every job is scored out of 10 against my CV, jobs that look like scams are set apart with the reason, and for any job it can build a tailored CV as Word and PDF.</p></div><div class="feat"><h3>What it does</h3><ul><li>CV upload, or &quot;Make CV with Claude&quot;: a chat that builds a reverse-chronological CV with a live preview</li><li>Search setup: up to 4 roles, country, fresher / internship level, whole states or single cities</li><li>Score out of 10 = Role (up to 5) + Place (up to 3) + Level (up to 2), each explained in plain words</li><li>Likely-fake rules: asks for a fee, no company name, WhatsApp-only contact, asks for bank details, plus my own rules</li><li>Up / Down votes with reasons (Location, Pay, Role not a fit, and more) teach the scoring what I like</li><li>Optional morning search at 8:00 (off by default); profile and CV-details editor</li></ul></div></div>
+    
+    <h3 class="sub reveal">Features, shown</h3>
+    <figure class="annot reveal" id="job-hunter-f1">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.446,&quot;y&quot;:0.267},{&quot;x&quot;:0.455,&quot;y&quot;:0.43799999999999994},{&quot;x&quot;:0.7140000000000001,&quot;y&quot;:0.41700000000000004},{&quot;x&quot;:0.35700000000000004,&quot;y&quot;:0.674},{&quot;x&quot;:0.825,&quot;y&quot;:0.929}]'>
+    <img src="assets/shots/jh-02-start-role-country-level.jpg" alt="Job Hunter with CV Builder: Tell it what you want" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Tell it what you want</h4><ol><li>Roles, most important first. The first 4 are searched.</li><li>Country: 10 options; it also picks the Indeed and Glassdoor site.</li><li>Level: fresher / entry-level and / or internships.</li><li>Places: tap a whole state or single cities.</li><li>Submit &amp; hunt jobs runs the searches.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="job-hunter-f2">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.58,&quot;y&quot;:0.21},{&quot;x&quot;:0.895,&quot;y&quot;:0.35},{&quot;x&quot;:0.41700000000000004,&quot;y&quot;:0.58},{&quot;x&quot;:0.51,&quot;y&quot;:0.647},{&quot;x&quot;:0.87,&quot;y&quot;:0.647}]'>
+    <img src="assets/shots/jh-06-jobs-cards-buttons.jpg" alt="Job Hunter with CV Builder: Every job is scored" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Every job is scored</h4><ol><li>Filter by text, minimum score and site; sort by best score or newest.</li><li>Score out of 10.</li><li>Role, Place and Level points for this job.</li><li>Build CV for this job: Word and PDF.</li><li>Up / Down vote teaches the scoring.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="job-hunter-f3">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.895,&quot;y&quot;:0.435},{&quot;x&quot;:0.55,&quot;y&quot;:0.505}]'>
+    <img src="assets/shots/jh-09-vote-down-reasons.jpg" alt="Job Hunter with CV Builder: Down-vote with a reason" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Down-vote with a reason</h4><ol><li>Pressing Down opens the reasons.</li><li>Pick a reason, or Cancel. Nothing is sent until a reason is chosen.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="job-hunter-f4">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.38,&quot;y&quot;:0.41},{&quot;x&quot;:0.897,&quot;y&quot;:0.424},{&quot;x&quot;:0.5,&quot;y&quot;:0.938}]'>
+    <img src="assets/shots/jh-13-fake-starting-rules.jpg" alt="Job Hunter with CV Builder: What counts as a fake job" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>What counts as a fake job</h4><ol><li>Fee or deposit, no company name, WhatsApp-only, bank details.</li><li>Remove turns a rule off; it can be added back.</li><li>Add my own words or phrases to look for.</li></ol></figcaption>
+</figure>
+    <h3 class="sub reveal">More screens <small>(click to enlarge)</small></h3>
+    <div class="gallery"><button class="thumb reveal" type="button" data-full="assets/shots/jh-20-landing-lets-hunt.jpg" data-cap="Landing page"><img src="assets/shots/jh-20-landing-lets-hunt.jpg" alt="Job Hunter with CV Builder: Landing page" loading="lazy"><span>Landing page</span></button><button class="thumb reveal" type="button" data-full="assets/shots/jh-05-jobs-top-stats-filters.jpg" data-cap="Jobs: totals and filter bar"><img src="assets/shots/jh-05-jobs-top-stats-filters.jpg" alt="Job Hunter with CV Builder: Jobs: totals and filter bar" loading="lazy"><span>Jobs: totals and filter bar</span></button><button class="thumb reveal" type="button" data-full="assets/shots/jh-08-why-this-score-open.jpg" data-cap="&quot;Why this score&quot; open"><img src="assets/shots/jh-08-why-this-score-open.jpg" alt="Job Hunter with CV Builder: &quot;Why this score&quot; open" loading="lazy"><span>&quot;Why this score&quot; open</span></button><button class="thumb reveal" type="button" data-full="assets/shots/jh-10-filters-score5-linkedin-newest.jpg" data-cap="Filters: Score 5+, Linkedin, newest"><img src="assets/shots/jh-10-filters-score5-linkedin-newest.jpg" alt="Job Hunter with CV Builder: Filters: Score 5+, Linkedin, newest" loading="lazy"><span>Filters: Score 5+, Linkedin, newest</span></button><button class="thumb reveal" type="button" data-full="assets/shots/jh-11-votes-taught-how-scores-work.jpg" data-cap="What my votes taught it"><img src="assets/shots/jh-11-votes-taught-how-scores-work.jpg" alt="Job Hunter with CV Builder: What my votes taught it" loading="lazy"><span>What my votes taught it</span></button><button class="thumb reveal" type="button" data-full="assets/shots/jh-15-profile-about-you.jpg" data-cap="My profile"><img src="assets/shots/jh-15-profile-about-you.jpg" alt="Job Hunter with CV Builder: My profile" loading="lazy"><span>My profile</span></button><button class="thumb reveal" type="button" data-full="assets/shots/jh-16-profile-searches-morning.jpg" data-cap="Searches and morning search"><img src="assets/shots/jh-16-profile-searches-morning.jpg" alt="Job Hunter with CV Builder: Searches and morning search" loading="lazy"><span>Searches and morning search</span></button><button class="thumb reveal" type="button" data-full="assets/shots/jh-18-make-cv-chat.jpg" data-cap="Make CV with Claude"><img src="assets/shots/jh-18-make-cv-chat.jpg" alt="Job Hunter with CV Builder: Make CV with Claude" loading="lazy"><span>Make CV with Claude</span></button><button class="thumb reveal" type="button" data-full="assets/shots/jh-19-check-cv-details.jpg" data-cap="Check your CV details"><img src="assets/shots/jh-19-check-cv-details.jpg" alt="Job Hunter with CV Builder: Check your CV details" loading="lazy"><span>Check your CV details</span></button></div>
+    <p class="note reveal">Status: on the day I captured it, it held 91 scored jobs from 4 saved searches. LinkedIn limits repeated searches, so the app shows a warning and carries on with the other sites.</p>
+  </div>
+</section>
+
+<section class="project" id="expense-tracker">
+  <div class="wrap">
+    <header class="reveal"><span class="num">02</span><h2>Expense Tracker</h2><p class="tagline">A phone-style money tracker with a calculator, charts, bill splitting and savings targets.</p><ul class="tags"><li>Single HTML file</li><li>Data stays in the browser</li></ul></header>
+    <div class="about reveal"><div class="about-text"><h3>About this project</h3><p>A money tracker built as one HTML file. I add income and expenses with a built-in calculator, and it shows my balance, today's spending and this month's savings. From the dashboard I can see a category chart, ask &quot;can I afford it?&quot;, read a bank statement, split bills with friends, set savings targets and download a report. It has dark and light themes, and the data stays in the browser.</p></div><div class="feat"><h3>What it does</h3><ul><li>Calculator (C, backspace, %, ÷, ×, −, +) to work out an amount before adding it</li><li>Income or expense; expenses get a category (Food, Travel, Shopping, Education, Bills, Entertainment)</li><li>Chart with date range: donut and bars by category, highest category tagged</li><li>&quot;Can I afford it?&quot; Suggestion: YES / NO with the working shown</li><li>Split with friends: who owes whom, Settle up, history</li><li>Savings targets with a per-day amount, and tips built from my own numbers</li><li>Bank statement CSV import with a possible-duplicate check; report to download, share, WhatsApp or email</li></ul></div></div>
+    
+    <h3 class="sub reveal">Features, shown</h3>
+    <figure class="annot reveal" id="expense-tracker-f1">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.475,&quot;y&quot;:0.04},{&quot;x&quot;:0.68,&quot;y&quot;:0.044000000000000004},{&quot;x&quot;:0.41,&quot;y&quot;:0.23},{&quot;x&quot;:0.5,&quot;y&quot;:0.47},{&quot;x&quot;:0.5,&quot;y&quot;:0.695},{&quot;x&quot;:0.5,&quot;y&quot;:0.81},{&quot;x&quot;:0.917,&quot;y&quot;:0.95}]'>
+    <img src="assets/shots/et-07-dashboard-with-data.jpg" alt="Expense Tracker: Dashboard" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Dashboard</h4><ol><li>Light / dark theme.</li><li>Restart wipes everything after a confirmation.</li><li>Balance, income and expenses.</li><li>Today's spending.</li><li>Chart.</li><li>Suggestion, Bank statement, Split, Savings.</li><li>Download report from every page.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="expense-tracker-f2">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.5,&quot;y&quot;:0.267},{&quot;x&quot;:0.648,&quot;y&quot;:0.444},{&quot;x&quot;:0.648,&quot;y&quot;:0.66},{&quot;x&quot;:0.5,&quot;y&quot;:0.78},{&quot;x&quot;:0.5,&quot;y&quot;:0.9690000000000001}]'>
+    <img src="assets/shots/et-03-transactions-calculator.jpg" alt="Expense Tracker: Calculator and add form" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Calculator and add form</h4><ol><li>Calculator display.</li><li>Operator keys.</li><li>Equals.</li><li>Choose Income or Expense.</li><li>Date and time, then Add Transaction.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="expense-tracker-f3">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.5,&quot;y&quot;:0.17800000000000002},{&quot;x&quot;:0.603,&quot;y&quot;:0.36},{&quot;x&quot;:0.49,&quot;y&quot;:0.62},{&quot;x&quot;:0.5,&quot;y&quot;:0.82}]'>
+    <img src="assets/shots/et-08-chart-donut.jpg" alt="Expense Tracker: Spending chart" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Spending chart</h4><ol><li>Limit to a date range.</li><li>Highest category.</li><li>Share of spending by category.</li><li>Amount and percentage per category.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="expense-tracker-f4">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.49,&quot;y&quot;:0.21},{&quot;x&quot;:0.5,&quot;y&quot;:0.4},{&quot;x&quot;:0.5,&quot;y&quot;:0.755}]'>
+    <img src="assets/shots/et-12-suggestion-yes.jpg" alt="Expense Tracker: Can I afford it?" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Can I afford it?</h4><ol><li>Type a price and press Check.</li><li>YES or NO, explained in words.</li><li>The numbers behind the answer.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="expense-tracker-f5">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.375,&quot;y&quot;:0.233},{&quot;x&quot;:0.5,&quot;y&quot;:0.36},{&quot;x&quot;:0.657,&quot;y&quot;:0.41600000000000004},{&quot;x&quot;:0.5,&quot;y&quot;:0.604}]'>
+    <img src="assets/shots/et-17-split-who-owes-whom.jpg" alt="Expense Tracker: Split with friends" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Split with friends</h4><ol><li>Friends I added.</li><li>Who owes whom.</li><li>Settle up when paid.</li><li>New split: what for, amount, who paid, who shares.</li></ol></figcaption>
+</figure>
+    <h3 class="sub reveal">More screens <small>(click to enlarge)</small></h3>
+    <div class="gallery"><button class="thumb reveal" type="button" data-full="assets/shots/et-02-dashboard-light-mode.jpg" data-cap="Light mode"><img src="assets/shots/et-02-dashboard-light-mode.jpg" alt="Expense Tracker: Light mode" loading="lazy"><span>Light mode</span></button><button class="thumb reveal" type="button" data-full="assets/shots/et-05-calculator-result.jpg" data-cap="Calculator: 120 × 3 = 360"><img src="assets/shots/et-05-calculator-result.jpg" alt="Expense Tracker: Calculator: 120 × 3 = 360" loading="lazy"><span>Calculator: 120 × 3 = 360</span></button><button class="thumb reveal" type="button" data-full="assets/shots/et-06-transaction-list.jpg" data-cap="Transaction list"><img src="assets/shots/et-06-transaction-list.jpg" alt="Expense Tracker: Transaction list" loading="lazy"><span>Transaction list</span></button><button class="thumb reveal" type="button" data-full="assets/shots/et-10-chart-date-range.jpg" data-cap="Chart from a chosen date"><img src="assets/shots/et-10-chart-date-range.jpg" alt="Expense Tracker: Chart from a chosen date" loading="lazy"><span>Chart from a chosen date</span></button><button class="thumb reveal" type="button" data-full="assets/shots/et-13-suggestion-no.jpg" data-cap="Suggestion: NO"><img src="assets/shots/et-13-suggestion-no.jpg" alt="Expense Tracker: Suggestion: NO" loading="lazy"><span>Suggestion: NO</span></button><button class="thumb reveal" type="button" data-full="assets/shots/et-20-savings-target-added.jpg" data-cap="Savings target"><img src="assets/shots/et-20-savings-target-added.jpg" alt="Expense Tracker: Savings target" loading="lazy"><span>Savings target</span></button><button class="thumb reveal" type="button" data-full="assets/shots/et-21-savings-how-to-save.jpg" data-cap="How to save tips"><img src="assets/shots/et-21-savings-how-to-save.jpg" alt="Expense Tracker: How to save tips" loading="lazy"><span>How to save tips</span></button><button class="thumb reveal" type="button" data-full="assets/shots/et-23-report-preview.jpg" data-cap="Report preview"><img src="assets/shots/et-23-report-preview.jpg" alt="Expense Tracker: Report preview" loading="lazy"><span>Report preview</span></button><button class="thumb reveal" type="button" data-full="assets/shots/et-26-bank-result-duplicate-check.jpg" data-cap="Bank statement with duplicate check"><img src="assets/shots/et-26-bank-result-duplicate-check.jpg" alt="Expense Tracker: Bank statement with duplicate check" loading="lazy"><span>Bank statement with duplicate check</span></button></div>
+    <p class="note reveal">These screenshots use sample entries I typed in to show the screens filled. The app itself starts empty.</p>
+  </div>
+</section>
+
+<section class="project" id="kkr-clothing">
+  <div class="wrap">
+    <header class="reveal"><span class="num">03</span><h2>KKR Clothing: Custom-Made Dresses</h2><p class="tagline">A luxury-styled storefront for made-to-measure clothing, from landing hero to bag.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Static website</li></ul></header>
+    <div class="about reveal"><div class="about-text"><h3>About this project</h3><p>A storefront for a made-to-measure clothing brand in purple and gold. A hero with a hanging gold hanger opens through a curtain into four &quot;looks&quot; (full costumes), each made of separate pieces. Every piece has its own page with photos, colour, sizes, quantity, Add to Cart and Buy Now, then a bag drawer and a checkout button.</p></div><div class="feat"><h3>What it does</h3><ul><li>Landing hero with a curtain transition into the shop</li><li>4 looks (11 pieces) with glowing hotspots on the photo: Purple Street, Classic Beige Shirt, White Shirt &amp; Denim, Navy Linen</li><li>Product pages with a photo gallery and the right size set for each piece: XS to XXL, waist 28 to 36, UK 6 to 10, one size, or Custom fit</li><li>&quot;Please select a size&quot; check, quantity, Add to Cart, Buy Now</li><li>Bag drawer with + / − / Remove and a subtotal</li><li>Customer review form with star rating; links to Instagram and X</li></ul></div></div>
+    
+    <h3 class="sub reveal">Features, shown</h3>
+    <figure class="annot reveal" id="kkr-clothing-f1">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.47,&quot;y&quot;:0.49},{&quot;x&quot;:0.28,&quot;y&quot;:0.88},{&quot;x&quot;:0.72,&quot;y&quot;:0.07},{&quot;x&quot;:0.87,&quot;y&quot;:0.07}]'>
+    <img src="assets/shots/kkr-00d-hero-hanger-final.jpg" alt="KKR Clothing: Custom-Made Dresses: Landing hero" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Landing hero</h4><ol><li>Gold hanger hanging in front of the chest; its thread stays behind the head.</li><li>Let's Grab: curtain opens into the shop.</li><li>Social and contact icons.</li><li>Bag with item count.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="kkr-clothing-f2">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.10400000000000001,&quot;y&quot;:0.62},{&quot;x&quot;:0.094,&quot;y&quot;:0.72},{&quot;x&quot;:0.44,&quot;y&quot;:0.71}]'>
+    <img src="assets/shots/kkr-04-lookbook-cards.jpg" alt="KKR Clothing: Custom-Made Dresses: The lookbook" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>The lookbook</h4><ol><li>Pieces in the look.</li><li>Complete-look price.</li><li>Open the look.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="kkr-clothing-f3">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.083,&quot;y&quot;:0.136},{&quot;x&quot;:0.07,&quot;y&quot;:0.23},{&quot;x&quot;:0.48,&quot;y&quot;:0.42},{&quot;x&quot;:0.43700000000000006,&quot;y&quot;:0.596},{&quot;x&quot;:0.475,&quot;y&quot;:0.73},{&quot;x&quot;:0.43,&quot;y&quot;:0.87}]'>
+    <img src="assets/shots/kkr-07-product-hoodie.jpg" alt="KKR Clothing: Custom-Made Dresses: Product page" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Product page</h4><ol><li>Back to the look.</li><li>Photo gallery thumbnails.</li><li>Custom-made tag.</li><li>Colour.</li><li>Sizes for this piece.</li><li>Custom fit: the team confirms measurements after ordering.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="kkr-clothing-f4">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.113,&quot;y&quot;:0.35},{&quot;x&quot;:0.49,&quot;y&quot;:0.456},{&quot;x&quot;:0.49,&quot;y&quot;:0.547},{&quot;x&quot;:0.49,&quot;y&quot;:0.624}]'>
+    <img src="assets/shots/kkr-21-buy-box.jpg" alt="KKR Clothing: Custom-Made Dresses: Buy box" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Buy box</h4><ol><li>Delivery status.</li><li>Quantity.</li><li>Add to Cart.</li><li>Buy Now.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="kkr-clothing-f5">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.725,&quot;y&quot;:0.218},{&quot;x&quot;:0.9570000000000001,&quot;y&quot;:0.2},{&quot;x&quot;:0.78,&quot;y&quot;:0.878},{&quot;x&quot;:0.795,&quot;y&quot;:0.938}]'>
+    <img src="assets/shots/kkr-25-bag-after-buy-now.jpg" alt="KKR Clothing: Custom-Made Dresses: Your Bag" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Your Bag</h4><ol><li>Change quantity with − and +.</li><li>Remove the item.</li><li>Subtotal.</li><li>Proceed to checkout.</li></ol></figcaption>
+</figure>
+    <h3 class="sub reveal">More screens <small>(click to enlarge)</small></h3>
+    <div class="gallery"><button class="thumb reveal" type="button" data-full="assets/shots/kkr-02-curtain-logo.jpg" data-cap="Curtain with the KKR logo"><img src="assets/shots/kkr-02-curtain-logo.jpg" alt="KKR Clothing: Custom-Made Dresses: Curtain with the KKR logo" loading="lazy"><span>Curtain with the KKR logo</span></button><button class="thumb reveal" type="button" data-full="assets/shots/kkr-03-lookbook-top.jpg" data-cap="Collection intro"><img src="assets/shots/kkr-03-lookbook-top.jpg" alt="KKR Clothing: Custom-Made Dresses: Collection intro" loading="lazy"><span>Collection intro</span></button><button class="thumb reveal" type="button" data-full="assets/shots/kkr-06-look1-purple-street.jpg" data-cap="Look 1: Purple Street"><img src="assets/shots/kkr-06-look1-purple-street.jpg" alt="KKR Clothing: Custom-Made Dresses: Look 1: Purple Street" loading="lazy"><span>Look 1: Purple Street</span></button><button class="thumb reveal" type="button" data-full="assets/shots/kkr-10-look2-beige-shirt.jpg" data-cap="Look 2: Beige Shirt"><img src="assets/shots/kkr-10-look2-beige-shirt.jpg" alt="KKR Clothing: Custom-Made Dresses: Look 2: Beige Shirt" loading="lazy"><span>Look 2: Beige Shirt</span></button><button class="thumb reveal" type="button" data-full="assets/shots/kkr-12-look3-denim.jpg" data-cap="Look 3: White Shirt &amp; Denim"><img src="assets/shots/kkr-12-look3-denim.jpg" alt="KKR Clothing: Custom-Made Dresses: Look 3: White Shirt &amp; Denim" loading="lazy"><span>Look 3: White Shirt &amp; Denim</span></button><button class="thumb reveal" type="button" data-full="assets/shots/kkr-16-look4-navy-linen.jpg" data-cap="Look 4: Navy Linen"><img src="assets/shots/kkr-16-look4-navy-linen.jpg" alt="KKR Clothing: Custom-Made Dresses: Look 4: Navy Linen" loading="lazy"><span>Look 4: Navy Linen</span></button><button class="thumb reveal" type="button" data-full="assets/shots/kkr-31-sizes-clothing-xs-to-custom.png" data-cap="Clothing sizes"><img src="assets/shots/kkr-31-sizes-clothing-xs-to-custom.png" alt="KKR Clothing: Custom-Made Dresses: Clothing sizes" loading="lazy"><span>Clothing sizes</span></button><button class="thumb reveal" type="button" data-full="assets/shots/kkr-22-select-size-warning.jpg" data-cap="&quot;Please select a size&quot;"><img src="assets/shots/kkr-22-select-size-warning.jpg" alt="KKR Clothing: Custom-Made Dresses: &quot;Please select a size&quot;" loading="lazy"><span>&quot;Please select a size&quot;</span></button><button class="thumb reveal" type="button" data-full="assets/shots/kkr-29-review-form.jpg" data-cap="Review form"><img src="assets/shots/kkr-29-review-form.jpg" alt="KKR Clothing: Custom-Made Dresses: Review form" loading="lazy"><span>Review form</span></button></div>
+    <p class="note reveal">Detail I fixed: the hanger was drawing behind the model, then its thread crossed the face. Now the hanger is in front of the chest and only its thread is behind the head. Status: checkout shows a thank-you message; online payment is not built yet.</p>
+  </div>
+</section>
+
+<section class="project" id="tdm-fight">
+  <div class="wrap">
+    <header class="reveal"><span class="num">04</span><h2>TDM Fight: 3D Browser Game</h2><p class="tagline">A first-person warehouse shooter, one player against four computer-controlled enemies.</p><ul class="tags"><li>three.js</li><li>JavaScript</li><li>Single HTML file</li></ul></header>
+    <div class="about reveal"><div class="about-text"><h3>About this project</h3><p>A first-person 3D shooter in the browser. I play the Hitman in a warehouse against four enemies in black. I use barricades for cover, lean around corners, collect an M416 with a 3x scope from the airdrop in the centre, and eliminate all four. The soldier is a 3D model with crouch, jump and lean animations, and the game has sound for shots, reloads and footsteps.</p></div><div class="feat"><h3>What it does</h3><ul><li>Movement: walk, run, strafe, jump, crouch, and peek (lean) left or right</li><li>Two weapons: AKM and the M416 with a real 3x scope view you aim through with the scroll wheel</li><li>Airdrop pickup prompt, reload bar, ammo counter and weapon slots</li><li>Enemies move along paths, take cover and fire in bursts</li><li>HUD: timer, life bar, enemies left, kill feed, key hints</li><li>Red screen and direction arrow when hit; pause, YOU DIED and WINNER! screens with kills, accuracy and time</li></ul></div></div>
+    <div class="keys reveal"><span class="key"><b>↑ ↓</b>Move</span><span class="key"><b>A / D</b>Strafe</span><span class="key"><b>← →</b>Peek</span><span class="key"><b>Shift + ↑</b>Run</span><span class="key"><b>Space</b>Jump</span><span class="key"><b>0</b>Crouch</span><span class="key"><b>Right click</b>Fire</span><span class="key"><b>Left click / F</b>Collect</span><span class="key"><b>Scroll</b>3x scope</span><span class="key"><b>R</b>Reload</span><span class="key"><b>1 / 2</b>Weapon</span></div>
+    <h3 class="sub reveal">Features, shown</h3>
+    <figure class="annot reveal" id="tdm-fight-f1">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.5,&quot;y&quot;:0.355},{&quot;x&quot;:0.5,&quot;y&quot;:0.57},{&quot;x&quot;:0.5,&quot;y&quot;:0.86}]'>
+    <img src="assets/shots/game-01-start-screen.jpg" alt="TDM Fight: 3D Browser Game: Start screen" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Start screen</h4><ol><li>The brief.</li><li>Every control, listed.</li><li>Play.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="tdm-fight-f2">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.037000000000000005,&quot;y&quot;:0.033},{&quot;x&quot;:0.5,&quot;y&quot;:0.055},{&quot;x&quot;:0.93,&quot;y&quot;:0.044000000000000004},{&quot;x&quot;:0.37,&quot;y&quot;:0.68},{&quot;x&quot;:0.927,&quot;y&quot;:0.83},{&quot;x&quot;:0.865,&quot;y&quot;:0.95},{&quot;x&quot;:0.16699999999999998,&quot;y&quot;:0.9359999999999999}]'>
+    <img src="assets/shots/game-02-match-start.jpg" alt="TDM Fight: 3D Browser Game: In the match" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>In the match</h4><ol><li>Timer.</li><li>Life bar.</li><li>Enemies left.</li><li>3D soldier model.</li><li>Weapon and ammo.</li><li>Weapon slots.</li><li>Key hints.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="tdm-fight-f3">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.5,&quot;y&quot;:0.28},{&quot;x&quot;:0.5,&quot;y&quot;:0.5},{&quot;x&quot;:0.875,&quot;y&quot;:0.12},{&quot;x&quot;:0.7879999999999999,&quot;y&quot;:0.87},{&quot;x&quot;:0.917,&quot;y&quot;:0.89}]'>
+    <img src="assets/shots/game-12-scope-3x.jpg" alt="TDM Fight: 3D Browser Game: 3x scope" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>3x scope</h4><ol><li>Pickup message.</li><li>Scoped view through the M416.</li><li>Kill feed and pickup log.</li><li>Scope zoom tag.</li><li>M416 ammo.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="tdm-fight-f4">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.22,&quot;y&quot;:0.305},{&quot;x&quot;:0.375,&quot;y&quot;:0.355},{&quot;x&quot;:0.063,&quot;y&quot;:0.65},{&quot;x&quot;:0.5,&quot;y&quot;:0.055}]'>
+    <img src="assets/shots/game-19-damage-vignette.jpg" alt="TDM Fight: 3D Browser Game: Taking damage" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Taking damage</h4><ol><li>Red hit splashes show where fire comes from.</li><li>Airdrop marker with the M416.</li><li>An enemy with an AK.</li><li>Life drops (91).</li></ol></figcaption>
+</figure>
+    <h3 class="sub reveal">More screens <small>(click to enlarge)</small></h3>
+    <div class="gallery"><button class="thumb reveal" type="button" data-full="assets/shots/game-03-move-forward.jpg" data-cap="Move forward"><img src="assets/shots/game-03-move-forward.jpg" alt="TDM Fight: 3D Browser Game: Move forward" loading="lazy"><span>Move forward</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-04-run.jpg" data-cap="Run"><img src="assets/shots/game-04-run.jpg" alt="TDM Fight: 3D Browser Game: Run" loading="lazy"><span>Run</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-05-jump.jpg" data-cap="Jump"><img src="assets/shots/game-05-jump.jpg" alt="TDM Fight: 3D Browser Game: Jump" loading="lazy"><span>Jump</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-06-crouch.jpg" data-cap="Crouch"><img src="assets/shots/game-06-crouch.jpg" alt="TDM Fight: 3D Browser Game: Crouch" loading="lazy"><span>Crouch</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-07-peek-left.jpg" data-cap="Peek left"><img src="assets/shots/game-07-peek-left.jpg" alt="TDM Fight: 3D Browser Game: Peek left" loading="lazy"><span>Peek left</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-08-peek-right.jpg" data-cap="Peek right"><img src="assets/shots/game-08-peek-right.jpg" alt="TDM Fight: 3D Browser Game: Peek right" loading="lazy"><span>Peek right</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-09-strafe.jpg" data-cap="Strafe"><img src="assets/shots/game-09-strafe.jpg" alt="TDM Fight: 3D Browser Game: Strafe" loading="lazy"><span>Strafe</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-10-collect-prompt.jpg" data-cap="Collect prompt"><img src="assets/shots/game-10-collect-prompt.jpg" alt="TDM Fight: 3D Browser Game: Collect prompt" loading="lazy"><span>Collect prompt</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-11-m416-collected.jpg" data-cap="M416 collected"><img src="assets/shots/game-11-m416-collected.jpg" alt="TDM Fight: 3D Browser Game: M416 collected" loading="lazy"><span>M416 collected</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-13-scope-fire-kill.jpg" data-cap="Firing through the scope"><img src="assets/shots/game-13-scope-fire-kill.jpg" alt="TDM Fight: 3D Browser Game: Firing through the scope" loading="lazy"><span>Firing through the scope</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-14-kill-feed.jpg" data-cap="Kill feed"><img src="assets/shots/game-14-kill-feed.jpg" alt="TDM Fight: 3D Browser Game: Kill feed" loading="lazy"><span>Kill feed</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-16-reloading.jpg" data-cap="Reloading"><img src="assets/shots/game-16-reloading.jpg" alt="TDM Fight: 3D Browser Game: Reloading" loading="lazy"><span>Reloading</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-17-switch-to-akm.jpg" data-cap="Switch weapon"><img src="assets/shots/game-17-switch-to-akm.jpg" alt="TDM Fight: 3D Browser Game: Switch weapon" loading="lazy"><span>Switch weapon</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-20-paused.jpg" data-cap="Paused"><img src="assets/shots/game-20-paused.jpg" alt="TDM Fight: 3D Browser Game: Paused" loading="lazy"><span>Paused</span></button><button class="thumb reveal" type="button" data-full="assets/shots/game-21-you-died.jpg" data-cap="You died"><img src="assets/shots/game-21-you-died.jpg" alt="TDM Fight: 3D Browser Game: You died" loading="lazy"><span>You died</span></button></div>
+    <p class="note reveal">Status: single-player against computer-controlled enemies; one map (the warehouse).</p>
+  </div>
+</section>
+
+<section class="project" id="exam-prep">
+  <div class="wrap">
+    <header class="reveal"><span class="num">05</span><h2>Ameen's Exam Prep</h2><p class="tagline">Turns my notes, question papers and slides into a study pack with summary, flashcards, quiz and likely questions.</p><ul class="tags"><li>Node.js</li><li>Local web app</li></ul></header>
+    <div class="about reveal"><div class="about-text"><h3>About this project</h3><p>A study app that runs on my laptop. I drop notes, old question papers or slides into an Inbox folder; the app reads each file, works out the subject, and builds a study pack: a summary, flashcards, a multiple-choice quiz and a list of likely exam questions. Every statement points back to the line in my file it came from, and the app keeps my progress for each file.</p></div><div class="feat"><h3>What it does</h3><ul><li>Files: PDF, PPTX, TXT, SRT, VTT, MD; subjects found automatically</li><li>Search across topics and questions; filter by pack status and subject</li><li>Summary with &quot;the one idea to remember&quot; and a source line for every point</li><li>Flashcards (Show answer, &quot;I knew it&quot; / &quot;Need practice&quot;, Save) and a 5-question quiz with the source after each answer</li><li>Important questions ranked by priority, each with a &quot;why&quot;</li><li>&quot;Guess first&quot; questions before studying, then a comparison with the right answers</li><li>Check list (&quot;13 checks passed&quot;) and a progress page: summary 20%, flashcards 40%, quiz 40%; weak topics</li></ul></div></div>
+    
+    <h3 class="sub reveal">Features, shown</h3>
+    <figure class="annot reveal" id="exam-prep-f1">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.6779999999999999,&quot;y&quot;:0.16399999999999998},{&quot;x&quot;:0.818,&quot;y&quot;:0.16399999999999998},{&quot;x&quot;:0.28300000000000003,&quot;y&quot;:0.247},{&quot;x&quot;:0.56,&quot;y&quot;:0.247},{&quot;x&quot;:0.767,&quot;y&quot;:0.247},{&quot;x&quot;:0.475,&quot;y&quot;:0.45799999999999996},{&quot;x&quot;:0.17300000000000001,&quot;y&quot;:0.664}]'>
+    <img src="assets/shots/ep-01-home-all-files.jpg" alt="Ameen's Exam Prep: My files" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>My files</h4><ol><li>Add a file.</li><li>Check the Inbox for new files.</li><li>Search topics and questions.</li><li>Filter by pack status.</li><li>Filter by subject.</li><li>Progress and &quot;Pack ready&quot;.</li><li>Make my study pack.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="exam-prep-f2">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.667,&quot;y&quot;:0.038},{&quot;x&quot;:0.828,&quot;y&quot;:0.13},{&quot;x&quot;:0.5,&quot;y&quot;:0.33},{&quot;x&quot;:0.3,&quot;y&quot;:0.653}]'>
+    <img src="assets/shots/ep-08-summary-top.jpg" alt="Ameen's Exam Prep: Summary" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Summary</h4><ol><li>Summary, Flashcards, Quiz, Important questions.</li><li>See the checks the app ran.</li><li>The one idea to remember.</li><li>Each point quotes the line it came from.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="exam-prep-f3">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.16699999999999998,&quot;y&quot;:0.32},{&quot;x&quot;:0.863,&quot;y&quot;:0.284},{&quot;x&quot;:0.25,&quot;y&quot;:0.54},{&quot;x&quot;:0.33,&quot;y&quot;:0.6779999999999999},{&quot;x&quot;:0.3,&quot;y&quot;:0.738},{&quot;x&quot;:0.857,&quot;y&quot;:0.8220000000000001}]'>
+    <img src="assets/shots/ep-13-flashcard-answer-marks.jpg" alt="Ameen's Exam Prep: Flashcards" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Flashcards</h4><ol><li>Card 1 of 12.</li><li>Save for later.</li><li>The answer.</li><li>Source line.</li><li>I knew it / Need practice.</li><li>Next card.</li></ol></figcaption>
+</figure>
+<figure class="annot reveal" id="exam-prep-f4">
+  <div class="shotbox"><div class="scroll"><div class="frame" data-callouts='[{&quot;x&quot;:0.5,&quot;y&quot;:0.478},{&quot;x&quot;:0.5,&quot;y&quot;:0.624},{&quot;x&quot;:0.25,&quot;y&quot;:0.773},{&quot;x&quot;:0.818,&quot;y&quot;:0.773},{&quot;x&quot;:0.5,&quot;y&quot;:0.856}]'>
+    <img src="assets/shots/ep-15-quiz-wrong-answer.jpg" alt="Ameen's Exam Prep: Quiz" width="600" height="450">
+    <svg class="arrows" aria-hidden="true"></svg>
+  </div></div><p class="hint">Swipe sideways to see the whole screenshot</p></div>
+  <figcaption><h4>Quiz</h4><ol><li>My pick, marked wrong.</li><li>The right answer.</li><li>Feedback message.</li><li>Next question.</li><li>Source from my file.</li></ol></figcaption>
+</figure>
+    <h3 class="sub reveal">More screens <small>(click to enlarge)</small></h3>
+    <div class="gallery"><button class="thumb reveal" type="button" data-full="assets/shots/ep-02-filter-pack-ready.jpg" data-cap="Filter: Pack ready"><img src="assets/shots/ep-02-filter-pack-ready.jpg" alt="Ameen's Exam Prep: Filter: Pack ready" loading="lazy"><span>Filter: Pack ready</span></button><button class="thumb reveal" type="button" data-full="assets/shots/ep-05-search-ecosystem-results.jpg" data-cap="Search results inside packs"><img src="assets/shots/ep-05-search-ecosystem-results.jpg" alt="Ameen's Exam Prep: Search results inside packs" loading="lazy"><span>Search results inside packs</span></button><button class="thumb reveal" type="button" data-full="assets/shots/ep-06-guess-first-question.jpg" data-cap="Guess first"><img src="assets/shots/ep-06-guess-first-question.jpg" alt="Ameen's Exam Prep: Guess first" loading="lazy"><span>Guess first</span></button><button class="thumb reveal" type="button" data-full="assets/shots/ep-10-summary-your-guesses.jpg" data-cap="Your guesses vs answers"><img src="assets/shots/ep-10-summary-your-guesses.jpg" alt="Ameen's Exam Prep: Your guesses vs answers" loading="lazy"><span>Your guesses vs answers</span></button><button class="thumb reveal" type="button" data-full="assets/shots/ep-11-pack-checks-13.jpg" data-cap="Checks list"><img src="assets/shots/ep-11-pack-checks-13.jpg" alt="Ameen's Exam Prep: Checks list" loading="lazy"><span>Checks list</span></button><button class="thumb reveal" type="button" data-full="assets/shots/ep-16-important-questions.jpg" data-cap="Important questions"><img src="assets/shots/ep-16-important-questions.jpg" alt="Ameen's Exam Prep: Important questions" loading="lazy"><span>Important questions</span></button><button class="thumb reveal" type="button" data-full="assets/shots/ep-17-progress-top.jpg" data-cap="Progress"><img src="assets/shots/ep-17-progress-top.jpg" alt="Ameen's Exam Prep: Progress" loading="lazy"><span>Progress</span></button><button class="thumb reveal" type="button" data-full="assets/shots/ep-19-progress-by-topic.jpg" data-cap="Progress by topic"><img src="assets/shots/ep-19-progress-by-topic.jpg" alt="Ameen's Exam Prep: Progress by topic" loading="lazy"><span>Progress by topic</span></button></div>
+    <p class="note reveal">Status: making a pack uses Claude Code on my laptop.</p>
+  </div>
+</section>
+
+<section class="contact-sec v-contact" id="contact">
+  <div class="wrap narrow reveal">
+    <h2 class="sec-title">Contact</h2>
+    <p class="contact-lead">Want to talk about my projects? Get in touch.</p>
+    <ul class="contact-list">
+      <li><span>Email</span><a href="mailto:ameenkkr2003@gmail.com">ameenkkr2003@gmail.com</a></li>
+      <li><span>LinkedIn</span><b>Ameen Ali K</b></li>
+    </ul>
+    <div class="share" id="share">
+      <h3>Share my portfolio</h3>
+      <div class="share-row">
+        <button type="button" class="sbtn" data-share="native" hidden>Share…</button>
+        <a class="sbtn" data-share="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="sbtn" data-share="linkedin" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="sbtn" data-share="x" target="_blank" rel="noopener">X</a>
+        <a class="sbtn" data-share="facebook" target="_blank" rel="noopener">Facebook</a>
+        <a class="sbtn" data-share="telegram" target="_blank" rel="noopener">Telegram</a>
+        <a class="sbtn" data-share="email">Email</a>
+        <button type="button" class="sbtn" data-share="copy">Copy link</button>
+      </div>
+      <p class="share-msg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>© 2026 Ameen Ali K</span><a href="#top">Back to top ↑</a></div></footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer"><button class="lb-close" type="button" aria-label="Close">×</button><img alt=""><p></p></div>
+<script src="js/main.js?v=12"></script>
+</body>
+</html>
